@@ -1,11 +1,11 @@
 :root {
-  --pine: #0f1e17;
-  --pine-2: #1f3d2e;
-  --ivory: #f4f3ee;
-  --sage: #edf1ea;
-  --lime: #c8f169;
-  --muted: #56645c;
-  --border: #dde0d5;
+  --pine: #1a1423;
+  --pine-2: #2d223d;
+  --ivory: #f7f4ef;
+  --sage: #efeae2;
+  --lime: #d4a359;
+  --muted: #61586c;
+  --border: #e2dad0;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--ivory); color: var(--pine); line-height: 1.65; }
